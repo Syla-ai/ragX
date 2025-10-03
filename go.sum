@@ -1,0 +1,10 @@
+github.com/Syla-ai/epubX v1.0.0 h1:4uwGMBVyK7+9oyp2x2Z5t3zhOE6W9mZEgAEhJTI9lkc=
+github.com/Syla-ai/epubX v1.0.0/go.mod h1:G2EkX8qWmAQg4+4FvieJ3yi0xq/TSd4Qt5szdYi0w+I=
+github.com/taylorskalyo/goreader v1.0.1 h1:eS9SYiHai2aAHhm+YMGRTqrvNt2aoRMTd7p6ftm0crY=
+github.com/taylorskalyo/goreader v1.0.1/go.mod h1:JrUsWCgnk4C3P5Jsr7Pf2mFrMpsR0ls/0bjR5aorYTI=
+github.com/will-nb/go_epub_reader v0.0.0-20231004132410-c71ab5cf35e2 h1:eXHux52nw/D2bQqNnXTvcQKzMiwynFA+1VzEvP6ur6M=
+github.com/will-nb/go_epub_reader v0.0.0-20231004132410-c71ab5cf35e2/go.mod h1:LkHSX5cXKYKq9/X7WjKnobaqju5NIqJ9vn4ETGwMSB8=
+golang.org/x/net v0.34.0 h1:Mb7Mrk043xzHgnRM88suvJFwzVrRfHEHJEl5/71CKw0=
+golang.org/x/net v0.34.0/go.mod h1:di0qlW3YNM5oh6GqDGQr92MyTozJPmybPK4Ev/Gm31k=
+golang.org/x/net v0.44.0 h1:evd8IRDyfNBMBTTY5XRF1vaZlD+EmWx6x8PkhR04H/I=
+golang.org/x/net v0.44.0/go.mod h1:ECOoLqd5U3Lhyeyo/QDCEVQ4sNgYsqvCZ722XogGieY=
